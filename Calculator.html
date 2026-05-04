@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="nav"><h1>Welcome to Calculator</h1></div>
+    <div class="outer">
+
+   <input type="text" id="display">
+
+<div class="keys">
+
+
+<button id="btn"  onclick="
+    currDisp=currDisp+'+';
+document.querySelector('#display').value=currDisp; ">+</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'%';
+document.querySelector('#display').value=currDisp;
+
+">%</button>
+<button id="btnc" onclick=" 
+currDisp='';
+document.querySelector('#display').value=currDisp;
+
+">CLR</button>
+
+
+
+
+<button id="btn" onclick=" 
+currDisp=currDisp-c;
+document.querySelector('#display').value=currDisp;
+
+">X</button>
+
+
+
+<button id="btn" 
+onclick="
+currDisp=currDisp+'-';
+document.querySelector('#display').value=currDisp;
+
+">-</button>
+
+<button id="btn" onclick=" 
+currDisp=currDisp+'7';
+document.querySelector('#display').value=currDisp;
+
+">7</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'8';
+document.querySelector('#display').value=currDisp;
+
+">8</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'9';
+document.querySelector('#display').value=currDisp;
+
+">9</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'*';
+document.querySelector('#display').value=currDisp;
+
+">*</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'4';
+document.querySelector('#display').value=currDisp;
+
+">4</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'5';
+document.querySelector('#display').value=currDisp;
+
+">5</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'6';
+document.querySelector('#display').value=currDisp;
+
+">6</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'/';
+document.querySelector('#display').value=currDisp;
+
+">/</button>
+<button id="btn" onclick="
+currDisp=currDisp+'1';
+document.querySelector('#display').value=currDisp;
+
+">1</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'2';
+document.querySelector('#display').value=currDisp;
+
+">2</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'3';
+document.querySelector('#display').value=currDisp;
+
+">3</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'.';
+document.querySelector('#display').value=currDisp;
+
+">.</button>
+<button id="btn" onclick=" 
+currDisp=currDisp+'0';
+document.querySelector('#display').value=currDisp;
+
+">0</button>
+
+<button id="btnR" onclick=" 
+currDisp=eval(currDisp);
+document.querySelector('#display').value=currDisp;
+
+">Result</button>
+
+
+<script>
+
+let currDisp='';
+document.querySelector('#display').value=currDisp;
+
+</script>
+
+
+</div>
+    </div>
+ 
+</body>
+</html>
